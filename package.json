@@ -11,8 +11,8 @@
     "selenium-test": "wdio ./tests/selenium/wdio.conf.js --skip-chromedriver"
   },
   "devDependencies": {
-    "@wdio/cli": "5.13.2",
-    "@wdio/devtools-service": "5.13.2",
+    "@wdio/cli": "10.2.0",
+    "@wdio/devtools-service": "11.3.0",
     "@wdio/dot-reporter": "5.13.2",
     "@wdio/junit-reporter": "5.13.2",
     "@wdio/local-runner": "5.13.2",
